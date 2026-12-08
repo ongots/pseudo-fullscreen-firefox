@@ -9,8 +9,10 @@
 
 [sidebar-expand-on-hover] #nav-bar:not(:hover, :focus-within, :has(*[open]), :has(*[dragstart]), [customizing]) :is(#personal-bookmarks, #urlbar-container) {opacity: 0}
 
-[sizemode=maximized][sidebar-expand-on-hover] #nav-bar:not([customizing]) {top: -39px}
-   [sizemode=normal][sidebar-expand-on-hover] #nav-bar:not([customizing]) {top: -30px}
+                   [sizemode=maximized][sidebar-expand-on-hover] #nav-bar:not([customizing]) {top: -39px}
+[uidensity=compact][sizemode=maximized][sidebar-expand-on-hover] #nav-bar:not([customizing]) {top: -35px}
+                      [sizemode=normal][sidebar-expand-on-hover] #nav-bar:not([customizing]) {top: -30px}
+   [uidensity=compact][sizemode=normal][sidebar-expand-on-hover] #nav-bar:not([customizing]) {top: -26px}
 
 [sidebar-expand-on-hover] #nav-bar:is(:hover, :focus-within, :has(*[open]), :has(*[dragstart]), [customizing]) {
   background-color: var(--toolbox-background-color) !important;
@@ -83,6 +85,7 @@ toolbar .toolbaritem-combined-buttons {
 .openintabs-menuitem
   {display: none !important}
 
+/* expanding the clickable area */
 #PlacesToolbarItems toolbarbutton.bookmark-item {
   margin: 0 !important;
   padding-inline: var(--toolbarbutton-outer-padding) !important;
@@ -97,11 +100,11 @@ toolbar .toolbaritem-combined-buttons {
   border-radius: var(--button-border-radius)}
 
 #PlacesToolbarItems toolbarbutton.bookmark-item > .toolbarbutton-icon {
-  padding: var(--toolbarbutton-padding-inner);
+  padding: var(--toolbarbutton-padding-inner, 4px);
   margin: 0 !important;
   border-radius: var(--button-border-radius);
-  width: 32px !important;
-  height: 32px !important}
+  width: calc(2 * var(--toolbarbutton-padding-inner, 4px) + 16px) !important;
+  height: calc(2 * var(--toolbarbutton-padding-inner, 4px) + 16px) !important}
 
 #PlacesToolbarItems toolbarbutton.bookmark-item[dragover] > label {color: var(--toolbarbutton-icon-fill-attention)}
 
@@ -112,12 +115,17 @@ toolbar .toolbaritem-combined-buttons {
 
 toolbarbutton.bookmark-item menupopup:not(menupopup menupopup) {margin: -9px -3px !important}
 
-@media (prefers-color-scheme: dark) {toolbarbutton.bookmark-item > image[src^="page-icon:https://github.com/"] {filter: invert(1)}}
-
 
 
 
 /*   Urlbar   */
+.urlbar-go-button,
+#picture-in-picture-button,
+#taskbar-tabs-button
+  {display: none !important}
+
+[lwtheme] .urlbarView {--link-color: var(--tab-border-color-selected)}
+
 /* expanding the clickable area */
 #urlbar:not([breakout]) > .urlbar-input-container,
 #nav-bar toolbarbutton.webextension-browser-action {
@@ -134,14 +142,6 @@ toolbarbutton.bookmark-item menupopup:not(menupopup menupopup) {margin: -9px -3p
   right: 0 !important}
 
 #urlbar:not([breakout]) > .urlbar-input-container::after {z-index: -1 !important}
-
-
-.urlbar-go-button,
-#picture-in-picture-button,
-#taskbar-tabs-button
-  {display: none !important}
-
-[lwtheme] .urlbarView {--link-color: var(--tab-border-color-selected)}
 
 
 
