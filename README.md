@@ -1,11 +1,10 @@
 ![alt text](demo.gif)
 
 ### Firefox
-1. If you have compact icons enabled, switch to normal
-2. In about:config (enter into the address bar) turn it on: `toolkit.legacyUserProfileCustomizations.stylesheets` `true`  
-3. Create a "chrome" folder in `Menu` > `Help` > `Troubleshooting Information` > `Profile Folder`
-4. Copy there userChrome.css
-5. Restart Firefox
+1. In about:config (enter into the address bar) turn it on: `toolkit.legacyUserProfileCustomizations.stylesheets` `true`  
+2. Create a "chrome" folder in `Menu` > `Help` > `Troubleshooting Information` > `Profile Folder`
+3. Copy userChrome.css into the folder
+4. Restart Firefox
 
 
 Drag Bookmarks Toolbar Items to the left of the address bar. 
@@ -36,20 +35,14 @@ Drag Bookmarks Toolbar Items to the left of the address bar.
 >`general.smoothScroll.mouseWheel.durationMaxMS` `380`  
 >Restore pinned tabs on demand
 >`browser.sessionstore.restore_pinned_tabs_on_demand` `true`  
->OS text scaling settings should only affect text scaling
->`browser.display.os-zoom-behavior` `2`  
->Trim https
->`browser.urlbar.trimHttps` `true`  
 >Decode URLs on copy
 >`browser.urlbar.decodeURLsOnCopy` `true`  
 
 </details>
 
-<details><summary><b1> Good themes </b1></summary>
+Good theme: [DarkMagic](https://addons.mozilla.org/ru/firefox/addon/nicothin-dark-magic/)
 
-[DarkMagic](https://addons.mozilla.org/ru/firefox/addon/nicothin-dark-magic/)
 
-</details>
 
 ### Sidebery
 1. [Install Sidebery](https://github.com/mbnuqw/sidebery)
