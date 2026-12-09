@@ -153,7 +153,7 @@ toolbarbutton.bookmark-item menupopup:not(menupopup menupopup) {margin: -9px -3p
 
 [sizemode=normal] #nav-bar:not(:hover):not(:focus-within):not(:has(*[open])):not(:has(*[dragstart])) #downloads-button:is([progress="true"], [notification="finish"], [attention="warning"]) {top: 30px}
 
-#downloads-button:is([progress], [notification], [attention="warning"]):not(:hover):not([open]) .toolbarbutton-badge) {background-color: light-dark(#fffc, #000c) !important}
+#downloads-button:is([progress], [notification], [attention="warning"]):not(:hover):not([open]) :is(.toolbarbutton-badge-stack, .toolbarbutton-badge) {background-color: light-dark(#fffc, #000c) !important}
 
 
 
