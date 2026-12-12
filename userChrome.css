@@ -34,7 +34,7 @@ toolbar .toolbaritem-combined-buttons {
 
 
 /*   Sidebar   */
-.tab-label {font-size: 14px}
+.tab-label {font-size: 13.5px}
 
 .tabbrowser-tab[pending] :is(.tab-icon-image, .tab-label) {opacity: .6 !important}
 
@@ -147,11 +147,12 @@ toolbarbutton.bookmark-item menupopup:not(menupopup menupopup) {margin: -9px -3p
 
 
 /*   Downloads   */
-#nav-bar:not(:hover):not(:focus-within):not(:has(*[open])):not(:has(*[dragstart])) #downloads-button:is([progress="true"], [notification="finish"], [attention="warning"]) {
-  position: relative;
-  top: 39px}
+#downloads-button  {position: relative}
 
-[sizemode=normal] #nav-bar:not(:hover):not(:focus-within):not(:has(*[open])):not(:has(*[dragstart])) #downloads-button:is([progress="true"], [notification="finish"], [attention="warning"]) {top: 30px}
+                                     #nav-bar:not(:hover):not(:focus-within):not(:has(*[open])):not(:has(*[dragstart])) #downloads-button:is([progress="true"], [notification="finish"], [attention="warning"]) {top: 39px}
+                 [uidensity=compact] #nav-bar:not(:hover):not(:focus-within):not(:has(*[open])):not(:has(*[dragstart])) #downloads-button:is([progress="true"], [notification="finish"], [attention="warning"]) {top: 35px}
+                   [sizemode=normal] #nav-bar:not(:hover):not(:focus-within):not(:has(*[open])):not(:has(*[dragstart])) #downloads-button:is([progress="true"], [notification="finish"], [attention="warning"]) {top: 30px}
+[uidensity=compact][sizemode=normal] #nav-bar:not(:hover):not(:focus-within):not(:has(*[open])):not(:has(*[dragstart])) #downloads-button:is([progress="true"], [notification="finish"], [attention="warning"]) {top: 26px}
 
 #downloads-button:is([progress], [notification], [attention="warning"]):not(:hover):not([open]) :is(.toolbarbutton-badge-stack, .toolbarbutton-badge) {background-color: light-dark(#fffc, #000c) !important}
 
